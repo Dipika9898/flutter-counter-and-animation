@@ -1,0 +1,88 @@
+Flutter crash report.
+Please report a bug at https://github.com/flutter/flutter/issues.
+
+## command
+
+flutter run -d chrome
+
+## exception
+
+ExistingDartDevelopmentServiceException: DartDevelopmentServiceException: JSON-RPC error 100: Existing VM service clients prevent DDS from taking control.
+
+```
+```
+
+## flutter doctor
+
+```
+[32m[✓][39m Flutter (Channel stable, 3.32.0, on Microsoft Windows
+    [Version 10.0.19045.6093], locale en-US) [26.8s]
+    [32m•[39m Flutter version 3.32.0 on channel stable at C:\flutter
+    [32m•[39m Upstream repository
+      https://github.com/flutter/flutter.git
+    [32m•[39m Framework revision be698c48a6 (2 months ago),
+      2025-05-19 12:59:14 -0700
+    [32m•[39m Engine revision 1881800949
+    [32m•[39m Dart version 3.8.0
+    [32m•[39m DevTools version 2.45.1
+
+[32m[✓][39m Windows Version (10 Home Single Language 64-bit, 22H2,
+    2009) [94.2s]
+
+[33m[!][39m Android toolchain - develop for Android devices (Android
+    SDK version 35.0.1) [20.3s]
+    [32m•[39m Android SDK at C:\Users\dell\AppData\Local\Android\sdk
+    [31m✗[39m cmdline-tools component is missing.
+      Try installing or updating Android Studio.
+      Alternatively, download the tools from
+      https://developer.android.com/studio#command-line-tools
+      -only and make sure to set the ANDROID_HOME environment
+      variable.
+      See https://developer.android.com/studio/command-line
+      for more details.
+    [31m✗[39m Android license status unknown.
+      Run `flutter doctor --android-licenses` to accept the
+      SDK licenses.
+      See https://flutter.dev/to/windows-android-setup for
+      more details.
+
+[32m[✓][39m Chrome - develop for the web [15.6s]
+    [32m•[39m Chrome at C:\Program
+      Files\Google\Chrome\Application\chrome.exe
+
+[31m[✗][39m Visual Studio - develop Windows apps [15.6s]
+    [31m✗[39m Visual Studio not installed; this is necessary to
+      develop Windows apps.
+      Download at
+      https://visualstudio.microsoft.com/downloads/.
+      Please install the "Desktop development with C++"
+      workload, including all of its default components
+
+[32m[✓][39m Android Studio (version 2024.3.2) [439ms]
+    [32m•[39m Android Studio at C:\Program Files\Android\Android
+      Studio
+    [32m•[39m Flutter plugin can be installed from:
+      🔨 https://plugins.jetbrains.com/plugin/9212-flutter
+    [32m•[39m Dart plugin can be installed from:
+      🔨 https://plugins.jetbrains.com/plugin/6351-dart
+    [32m•[39m Java version OpenJDK Runtime Environment (build
+      21.0.6+-13368085-b895.109)
+
+[32m[✓][39m VS Code (version 1.102.2) [284ms]
+    [32m•[39m VS Code at
+      C:\Users\dell\AppData\Local\Programs\Microsoft VS Code
+    [32m•[39m Flutter extension version 3.114.0
+
+[32m[✓][39m Connected device (3 available) [4.6s]
+    [32m•[39m Windows (desktop) • windows • windows-x64    •
+      Microsoft Windows [Version 10.0.19045.6093]
+    [32m•[39m Chrome (web)      • chrome  • web-javascript • Google
+      Chrome 138.0.7204.169
+    [32m•[39m Edge (web)        • edge    • web-javascript •
+      Microsoft Edge 138.0.3351.109
+
+[32m[✓][39m Network resources [4.0s]
+    [32m•[39m All expected network resources are available.
+
+[33m![39m Doctor found issues in 2 categories.
+```

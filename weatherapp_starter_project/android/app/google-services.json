@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "640445075106",
+    "project_id": "weather-starter-project",
+    "storage_bucket": "weather-starter-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:640445075106:android:ba5ea87a552f3ecd2f51fb",
+        "android_client_info": {
+          "package_name": "com.example.weatherapp_starter_project"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "640445075106-mmtl3e1t1vvteg62ujtvk6gtal7srd7f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8WMlgSydEvAFjutwJUQm62V2ws6MDWvA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "640445075106-mmtl3e1t1vvteg62ujtvk6gtal7srd7f.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "640445075106-bg1pqfofm12nasa1h3or6ogpd1fktcnl.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.weatherappStarterProject"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
